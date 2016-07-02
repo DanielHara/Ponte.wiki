@@ -1,0 +1,1 @@
+Exercício de Design PAttern Ponte de CES-22. Uma imagem do programa em funcionamento está em "Issues".
